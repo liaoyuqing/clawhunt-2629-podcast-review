@@ -1,0 +1,48 @@
+# node scripts/capture-screenshots.mjs（Playwright 截图与页面取值）
+# 采集时间：2026-12-06T12:52:32.643Z
+# 说明：命令在仓库根目录执行；绝对路径已替换为 .
+
+saved 01-default-open8-no-submit.png
+saved 02-ac1-playing-from-start-minus-3.png
+saved 03-ac2-authorized-without-doc.png
+saved 04-ac3-open0-submit-visible.png
+saved 05-ac3-submitted-next-step.png
+saved 06-manual-select-dialog.png
+saved 07-manual-created-employee-mark.png
+[
+  {
+    "shot": "01-default-open8-no-submit.png",
+    "openCount": "8",
+    "submitVisible": 0,
+    "hint": "还有 8 条标红待处理\n处理完才出现「提交下一步」"
+  },
+  {
+    "shot": "02-ac1-playing-from-start-minus-3.png",
+    "position": "00:12",
+    "range": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+  },
+  {
+    "shot": "03-ac2-authorized-without-doc.png",
+    "required": "请选择一份授权书后再确认（必填）",
+    "confirmDisabled": ""
+  },
+  {
+    "shot": "04-ac3-open0-submit-visible.png",
+    "openCount": "0",
+    "submitVisible": 1
+  },
+  {
+    "shot": "05-ac3-submitted-next-step.png",
+    "result": "✓\n已提交下一步（剪辑执行单）\n复核单 RV-ep-2629-01"
+  },
+  {
+    "shot": "06-manual-select-dialog.png",
+    "quote": "主持人\n转写段落 c03\n00:42–00:45\n「先填满再说」"
+  },
+  {
+    "shot": "07-manual-created-employee-mark.png",
+    "toast": "已新增员工标红 emp-01，进入待处理队列",
+    "openCount": "9",
+    "employeeMarks": 4
+  }
+]

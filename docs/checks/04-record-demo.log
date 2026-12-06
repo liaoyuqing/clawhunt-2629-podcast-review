@@ -1,0 +1,80 @@
+# node scripts/record-demo.mjs（Playwright 录屏与 700ms 采样）
+# 采集时间：2026-12-06T12:52:32.644Z
+# 说明：命令在仓库根目录执行；绝对路径已替换为 .
+
+{
+  "before": {
+    "position": "00:00",
+    "range": "点击右侧任一条标红开始试听：从 start_sec 前 3 秒起播，播到 end_sec 自动暂停。"
+  },
+  "samples": [
+    {
+      "t": 2,
+      "position": "00:12",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 717,
+      "position": "00:12",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 1432,
+      "position": "00:12",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 2142,
+      "position": "00:13",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 2846,
+      "position": "00:13",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 3557,
+      "position": "00:14",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 4276,
+      "position": "00:15",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 4988,
+      "position": "00:16",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 5697,
+      "position": "00:16",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 6401,
+      "position": "00:17",
+      "playing": "true",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    },
+    {
+      "t": 7117,
+      "position": "00:18",
+      "playing": "false",
+      "caption": "播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停"
+    }
+  ],
+  "video": "docs\\media\\ac1-playback-12s-to-18s.webm",
+  "bytes": 1406693
+}

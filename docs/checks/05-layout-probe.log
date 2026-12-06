@@ -1,0 +1,75 @@
+# node scripts/layout-probe.mjs（1440×960 布局几何测量）
+# 采集时间：2026-12-06T12:52:52.244Z
+# 说明：命令在仓库根目录执行；绝对路径已替换为 .
+
+{
+  "layout": {
+    "viewport": {
+      "w": 1440,
+      "h": 960
+    },
+    "docScrollWidth": 1440,
+    "docScrollHeight": 960,
+    "header": {
+      "x": 28,
+      "y": 22,
+      "w": 1384,
+      "h": 88
+    },
+    "leftCol": {
+      "x": 28,
+      "y": 205,
+      "w": 821,
+      "h": 731
+    },
+    "player": {
+      "x": 28,
+      "y": 205,
+      "w": 821,
+      "h": 96
+    },
+    "transcriptPanel": {
+      "x": 28,
+      "y": 313,
+      "w": 821,
+      "h": 623
+    },
+    "rightPanel": {
+      "x": 865,
+      "y": 205,
+      "w": 547,
+      "h": 731
+    },
+    "openBadge": {
+      "x": 1153,
+      "y": 33,
+      "w": 16,
+      "h": 26
+    },
+    "notice": {
+      "x": 28,
+      "y": 124,
+      "w": 1384,
+      "h": 67
+    },
+    "transcriptBody": {
+      "x": 29,
+      "y": 363,
+      "w": 819,
+      "h": 572
+    },
+    "lastRiskItem": {
+      "x": 876,
+      "y": 1330,
+      "w": 525,
+      "h": 137
+    }
+  },
+  "text": {
+    "title": "内容风险复核 · 创始人播客栏目",
+    "open": "8",
+    "badgeCount": 8,
+    "transcriptHeight": 572,
+    "transcriptScrollHeight": 1381
+  }
+}

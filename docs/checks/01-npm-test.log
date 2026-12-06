@@ -1,0 +1,66 @@
+﻿# npm test（Vitest）
+# 采集时间：2026-12-06T13:16:31.0004556Z
+# 说明：命令在仓库根目录执行；绝对路径已替换为 .
+
+> clawhunt-2629-podcast-review@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.4 .
+
+ ✓ src/lib/time.test.ts (4 tests) 7ms
+ ✓ src/lib/selection.test.ts (3 tests) 48ms
+node.exe : stderr | src/pages/review.ac2.test.tsx > AC2：选择「已补授权」但未选授权书时不能提交 > 未选授权书时确认按钮禁用、出现必填错误、点击不产生处理结果
+At line:1 char:1
++ & "E:\node-v26/node.exe" "E:\node-v26/node_modules/npm/bin/npm-cli.js ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (stderr | src/pa...现必填错误、点击不产生处理结果:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | src/pages/review.behaviour.test.tsx > 页面其余显性要求 > 固定提示 AI 标红仅供参考，需员工复核，并说明不发送、不改节目、不计算金额
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | src/pages/review.ac3.test.tsx > AC3：open 数为 0 后才出现「提交下一步」按钮 > 初始 8 条待处理时没有提交按钮，处理完全部后按钮出现并可提交
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | src/pages/review.ac1.test.tsx > AC1：点击标红条目后播放器从 start_sec 前 3 秒开始播放 > r01（start_sec 15s）定位到 12s、进入播放态并高亮条目标题
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ src/pages/review.ac1.test.tsx (4 tests) 780ms
+ ✓ src/pages/review.ac2.test.tsx (2 tests) 822ms
+   ✓ AC2：选择「已补授权」但未选授权书时不能提交 > 未选授权书时确认按钮禁用、出现必填错误、点击不产生处理结果  348ms
+   ✓ AC2：选择「已补授权」但未选授权书时不能提交 > 选中一份授权书后按钮可用，确认后写入授权书且 open 数减 1  471ms
+ ✓ src/pages/review.behaviour.test.tsx (5 tests) 1234ms
+   ✓ 页面其余显性要求 > 误报必须填写说明，填够 5 个字后才能确认  464ms
+ ✓ src/pages/review.ac3.test.tsx (2 tests) 1821ms
+   ✓ AC3：open 数为 0 后才出现「提交下一步」按钮 > 初始 8 条待处理时没有提交按钮，处理完全部后按钮出现并可提交  1548ms
+
+ Test Files  6 passed (6)
+      Tests  20 passed (20)
+   Start at  21:15:57
+   Duration  32.60s (transform 9.64s, setup 2.54s, collect 75.32s, tests 4.71s, environment 5.55s, prepare 1.17s)
+
+
+

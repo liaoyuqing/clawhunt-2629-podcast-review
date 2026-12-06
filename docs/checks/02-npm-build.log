@@ -1,0 +1,21 @@
+﻿# npm run build（tsc -b + vite build）
+# 采集时间：2026-12-06T13:17:30.1644076Z
+# 说明：命令在仓库根目录执行；绝对路径已替换为 .
+
+> clawhunt-2629-podcast-review@1.0.0 build
+> npm run typecheck && vite build
+
+
+> clawhunt-2629-podcast-review@1.0.0 typecheck
+> tsc -b
+
+vite v6.3.5 building for production...
+transforming...
+✓ 3912 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:   0.33 kB
+dist/assets/index-hu8q8Mg1.css   95.23 kB │ gzip:  11.75 kB
+dist/assets/index-BKb_WVos.js   306.07 kB │ gzip: 100.64 kB
+✓ built in 35.48s
+

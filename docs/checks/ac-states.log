@@ -1,0 +1,15 @@
+# 工单 2629 AC 状态实测（制表符分隔：AC / 状态项 / 期望值 / 实测值 / 证据文件）
+# 采集时间：2026-12-06T12:52Z；截图与录屏脚本见 scripts/，原始输出见同目录 03/04 日志。
+AC	状态项	期望值	实测值	证据文件
+AC1	点击标红 r01 后播放器起始位置	00:12（start_sec 15s − 3s）	00:12	docs/screenshots/02-ac1-playing-from-start-minus-3.png
+AC1	播放区间说明文案	起点 00:12，终点 00:18	播放区间 00:12 → 00:18 · 起点 = start_sec 15s − 3s = 12s，播到 end_sec 18s 自动暂停	docs/screenshots/02-ac1-playing-from-start-minus-3.png
+AC1	从 start−3 播到 end_sec 自动暂停	位置序列 00:12 → 00:18 且结束暂停	00:12,00:12,00:12,00:13,00:13,00:14,00:15,00:16,00:16,00:17,00:18；data-playing true→false	docs/media/ac1-playback-12s-to-18s.webm
+AC1	单测覆盖 playbackStartSec（含负值钳制）与播放结束暂停	2 个用例通过	vitest 全绿 20/20（playbackStartSec 3 → 0，15 → 12）	docs/checks/01-npm-test.log
+AC2	选择「已补授权」但未选授权书	确认按钮禁用并提示必填	confirmDisabled 属性存在；提示「请选择一份授权书后再确认（必填）」	docs/screenshots/03-ac2-authorized-without-doc.png
+AC2	单测覆盖无授权书不可提交	用例通过	vitest 全绿（含 R-T1 授权书必选断言）	docs/checks/01-npm-test.log
+AC3	open=8 时提交按钮	不出现	open-count=8，submit-next 不可见（count 0）	docs/screenshots/01-default-open8-no-submit.png
+AC3	open=0 时提交按钮	出现	open-count=0，submit-next 可见（count 1）	docs/screenshots/04-ac3-open0-submit-visible.png
+AC3	open=0 提交后结果	显示提交回执	「已提交下一步（剪辑执行单）复核单 RV-ep-2629-01」	docs/screenshots/05-ac3-submitted-next-step.png
+AC3	单测覆盖按钮出现条件	用例通过	vitest 全绿（open 数归零后按钮出现）	docs/checks/01-npm-test.log
+附加	员工框选新增标红	新增员工来源标红并进入待处理队列	openCount 9，employeeMarks 4，toast「已新增员工标红 emp-01，进入待处理队列」	docs/screenshots/06-manual-select-dialog.png、docs/screenshots/07-manual-created-employee-mark.png
+附加	1440×960 无横向溢出	docScrollWidth = 1440	1440（docScrollHeight 960）	docs/checks/05-layout-probe.log
